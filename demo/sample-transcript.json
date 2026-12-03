@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "course_id": "12345",
+  "sub_id": "67890",
+  "title": "交互测试示例（人工编写，不是真实课程转写）",
+  "source": "synthetic_demo",
+  "warnings": ["此文件只演示界面，不代表真实课程内容、识别结果或准确率。"],
+  "speakers": {"SPEAKER_00": "说话人 1", "SPEAKER_01": "说话人 2"},
+  "segments": [
+    {"id":"s000000","start":12.25,"end":18.5,"speaker":"SPEAKER_00","text":"这是人工编写的界面演示字幕，不是课程原话。","timing_quality":"synthetic_demo"},
+    {"id":"s000001","start":24,"end":28,"speaker":"SPEAKER_01","text":"可以点击时间跳转，再给说话人手动命名。","timing_quality":"synthetic_demo"},
+    {"id":"s000002","start":600.25,"end":609,"speaker":"SPEAKER_00","text":"搜索、修改和导出使用同一组字幕编号。","timing_quality":"synthetic_demo"}
+  ]
+}

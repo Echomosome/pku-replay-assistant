@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "北大课程回放助手",
+  "version": "0.2.0",
+  "minimum_chrome_version": "120",
+  "description": "课程字幕、多候选 AI 校对、说话人标注、时间定位和 DeepSeek 复习笔记。配合本机服务使用。",
+  "permissions": ["storage", "cookies", "downloads"],
+  "host_permissions": [
+    "*://pku.edu.cn/*",
+    "https://course.pku.edu.cn/*",
+    "https://onlineroomse.pku.edu.cn/*",
+    "https://yjapise.pku.edu.cn/*",
+    "https://resourcese.pku.edu.cn/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "回放助手设置"},
+  "options_page": "options.html",
+  "content_scripts": [{
+    "matches": ["https://course.pku.edu.cn/webapps/bb-streammedia-hqy-BBLEARN/*", "https://onlineroomse.pku.edu.cn/player*"],
+    "js": ["core.js", "content.js"],
+    "all_frames": true,
+    "run_at": "document_idle"
+  }],
+  "content_security_policy": {"extension_pages": "script-src 'self'; object-src 'self'"}
+}

@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>回放助手设置</title><link rel="stylesheet" href="options.css"></head>
+<body><main><p class="eyebrow">PKU REPLAY ASSISTANT · v0.2.0</p><h1>把课堂内容连回原视频</h1><p>浏览器负责播放与字幕，本机负责转写、说话人分离和多候选校对。</p>
+<section><h2>连接本机服务</h2><p>服务地址：<code>http://127.0.0.1:8765</code></p><label for="token">本机服务启动窗口中的配对令牌</label><input id="token" type="password" autocomplete="off" placeholder="粘贴本机配对令牌"><button id="pair">保存并检查连接</button><button id="check">检查当前连接</button><pre id="status" role="status">尚未检查</pre></section>
+<section><h2>教学网登录检查</h2><p>用于排查“找不到 _token”。只显示权限状态、Cookie 数量和作用域，不显示 Cookie 值或 JWT，不向外发送诊断。</p><button id="auth-check">检查教学网登录</button><pre id="auth-status" role="status">尚未检查</pre></section>
+<section><h2>数据与费用</h2><p>音频与字幕默认保存在你的电脑。教学网 JWT、课次授权和媒体 Cookie 不发送给 DeepSeek，也不写入课程文档。</p><p>DeepSeek API Key 和 Hugging Face Token 填在项目的本机 <code>.env</code> 中。生成笔记或使用 AI 校对前需勾选数据发送与费用同意项。校对会发送所选区间的字幕、语音候选、相邻字幕及你填写的课程术语；音频和手动说话人姓名保留在本机。</p><p>AI 校对默认生成建议，接受后才更新字幕；原稿、建议和操作记录保存在 JSON 中。候选分数不是准确率，对齐成功不表示文字已被证实。</p><p>说话人编号代表声纹聚类，不代表真实身份；请根据课程内容手动命名。仅处理你有权访问且允许作个人学习使用的课程内容。</p></section></main><script src="options.js"></script></body></html>

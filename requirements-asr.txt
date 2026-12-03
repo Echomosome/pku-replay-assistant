@@ -1,0 +1,3 @@
+-r requirements.txt
+# Stable release verified against PyPI on 2026-10-25; not the main-branch RC.
+whisperx==3.8.6

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "course_id": "1",
+  "sub_id": "1",
+  "title": "纯人工构造的评测格式示例，不是真实课堂或 ASR 结果",
+  "source": "synthetic_example_only",
+  "speakers": {"teacher": "示例教师", "student": "示例学生"},
+  "segments": [
+    {"id": "s000000", "start": 0.0, "end": 4.0, "text": "我们先讨论可判定性与规约。", "speaker": "teacher"},
+    {"id": "s000001", "start": 5.0, "end": 8.5, "text": "这里为什么是不可判定的？", "speaker": "student"},
+    {"id": "s000002", "start": 9.0, "end": 13.0, "text": "请检查规约的方向，并保留条件 x ≤ 1.5。", "speaker": "teacher"}
+  ]
+}

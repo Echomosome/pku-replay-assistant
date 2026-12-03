@@ -1,0 +1,2 @@
+# Lightweight media decryption. HTTP service and DeepSeek client use Python stdlib.
+cryptography>=43,<51

@@ -1,0 +1,37 @@
+# Local credentials, dependencies, model weights, and course data
+.env
+.env.*
+!.env.example
+/.venv/
+/.models/
+/data/
+/node_modules/
+
+# Local samples and delivery archives
+/docs/EVIDENCE_REVIEW.md
+/docs/TEST_REPORT.md
+/UPGRADE.md
+/auth-fix-v*/
+/pku-replay-upgrade-v*/
+/extension-backups/
+/upgrade-backups/
+*.zip
+asr-*.json
+
+# Python and browser test output
+__pycache__/
+*.pyc
+.pytest_cache/
+playwright-report/
+*.wav
+*.mp4
+*.m4a
+*.mp3
+*.webm
+*.m3u8
+*.srt
+*.vtt
+*.ts
+!extension/*.ts
+diagnostic-report.txt
+test-results/

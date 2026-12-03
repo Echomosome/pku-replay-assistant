@@ -1,0 +1,7 @@
+{
+  "name": "pku-replay-assistant-tests",
+  "private": true,
+  "version": "0.2.0",
+  "scripts": {"test": "node --test tests/test_extension.cjs tests/test_refinement_ui.cjs", "test:ui": "node tests/test_ui.cjs"},
+  "devDependencies": {"playwright": "^1.62.1"}
+}
